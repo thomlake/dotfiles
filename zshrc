@@ -115,4 +115,11 @@ source $ZSH/oh-my-zsh.sh
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
+export MLFLOW_TRACKING_URI="http://127.0.0.1:5000"
+
 alias unity="open -na Unity"
+alias ls="ls --color=auto"
+alias lg="ls --group-directories-first"
+alias mlflow-up='( cd ~/mlflow-data && docker compose up -d )'
+alias mlflow-down='( cd ~/mlflow-data && docker compose down )'
+alias mlflow-logs='( cd ~/mlflow-data && docker compose logs -f mlflow )'
